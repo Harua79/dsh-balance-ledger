@@ -1,0 +1,3 @@
+- insert:
+    - id: balance-ledger
+      name: '@local/dsh-balance-ledger'
