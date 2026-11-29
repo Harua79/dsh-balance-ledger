@@ -1098,7 +1098,7 @@ window.__ModuleLoader__.load({
 				try {
 					for await (const frame of stream) {
 						const state = frame.value;
-						signedIn = state?.status === 'credential-stored';
+						signedIn = (state?.state ?? state)?.status === 'credential-stored';
 						frame.accept();
 						if (signedIn) {
 							void refresh();
